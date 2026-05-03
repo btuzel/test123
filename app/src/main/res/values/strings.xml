@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Premier</string>
+    <string name="top_movies">Top movies</string>
+    <string name="connection_error">Connection error</string>
+    <string name="api_key">PUT_YOUR_TMDB_API_KEY_HERE</string>
+</resources>
